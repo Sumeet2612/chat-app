@@ -1,0 +1,18 @@
+
+# Environment variables
+backend/.env
+frontend/.env
+
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+# Environment files (all directories)
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Optional: keep example environment files
+!.env.example
